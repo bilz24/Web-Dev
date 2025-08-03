@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let balls = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        let basket = []
+        let chunksOfBallsInOneArray = []
+        function chunksArray(array, size){
+            for (let i = 0; i < balls.length; i++){
+                basket.push(balls[i])
+                if (basket.length === size || i === balls.length - 1){
+                    chunksOfBallsInOneArray.push(basket)
+                    basket = []
+                }
+            }
+        }
+        chunksArray(balls, 4)
+        console.log(chunksOfBallsInOneArray)
+    </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50%;
+} */
+.nav{
+    display: flex;
+    background-color: #0f1111;
+    /* justify-content: space-between; */
+    align-items: center;
+    height: 60px;
+}
+.nav li{
+    display: flex;
+    list-style: none;
+    display: inline-block;
+    
+
+}
+.nav li a{
+    text-decoration: none;
+    color:white;
+}
+p{
+    font-size: 25px;
+    color: orange;
+}
+
+li{
+    justify-content: space-between;
+}

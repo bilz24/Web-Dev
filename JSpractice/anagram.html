@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // take list of anagrams and return the main list in which same alphabets words are in seperate list
+        let anagrams = ["listen", "silent", "enlist", "eat", "ate", "cat", "tac", "god", "dog"];
+        let anagramList = [];
+        let anagram = [];
+        for (let i = 0; i < anagrams.length; i++) {
+            let word = anagrams[i];
+            let sortedWord = word.split("").sort().join("");
+            let found = false;
+            for (let j = 0; j < anagramList.length; j++) {
+                if (anagramList[j][0] === sortedWord) {
+                    anagramList[j].push(word);
+                    found = true;
+                    break;
+                }
+            }
+            if (!found) {
+                anagramList.push([sortedWord, word]);
+            }
+        }
+    </script>
+</body>
+</html>

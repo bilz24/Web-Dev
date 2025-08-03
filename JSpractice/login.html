@@ -1,0 +1,105 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Login</title>
+    <style>
+        /* Base reset */
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+        body {
+        font-family: 'Segoe UI', sans-serif;
+        background-color: #f4f6f8;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        }
+
+        /* Container */
+        .container {
+        background-color: white;
+        padding: 2rem;
+        border-radius: 1rem;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        max-width: 400px;
+        }
+
+        /* Form section */
+        .form-section h2 {
+        margin-bottom: 1.5rem;
+        color: #333;
+        text-align: center;
+        }
+
+        .form {
+        display: flex;
+        flex-direction: column;
+        }
+
+        label {
+        margin-bottom: 0.5rem;
+        font-size: 0.9rem;
+        color: #555;
+        }
+
+        input {
+        padding: 0.75rem;
+        border: 1px solid #ccc;
+        border-radius: 0.5rem;
+        margin-bottom: 1.25rem;
+        font-size: 1rem;
+        transition: border 0.3s ease;
+        }
+        input:focus {
+        border-color: #007bff;
+        outline: none;
+        }
+
+        /* Submit button */
+        button {
+        padding: 0.75rem;
+        background-color: #007bff;
+        color: #fff;
+        font-size: 1rem;
+        border: none;
+        border-radius: 0.5rem;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        }
+        button:hover {
+        background-color: #0056b3;
+        }
+
+        /* Responsive */
+        @media (max-width: 500px) {
+        .container {
+            padding: 1.5rem;
+        }
+        }
+    </style>
+    </head>
+    <body>
+    <main class="container">
+        <section class="form-section">
+        <h2>Login</h2>
+        <form class="form" aria-label="Login form">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required />
+
+            <button type="submit">Login</button>
+        </form>
+        </section>
+    </main>
+
+    <script src="localStorag.js"></script>
+    </body>
+    </html>

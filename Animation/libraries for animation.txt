@@ -1,0 +1,11 @@
+for scrolling library
+https://michalsnik.github.io/aos/
+
+https://animate.style/
+
+https://www.minimamente.com/project/magic/
+
+https://locomotivemtl.github.io/locomotive-scroll/
+
+https://elrumordelaluz.github.io/csshake/
+
